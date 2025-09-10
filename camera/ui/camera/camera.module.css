@@ -1,0 +1,81 @@
+.camera{
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    z-index: 9999;
+    transform: translateX(-50%) translateY(-50%);
+    border-radius: 24px;
+    overflow: hidden;
+    width: 800px;
+    height: 700px;
+}
+.camera__controls{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    mix-blend-mode: difference;
+    z-index: 9998;
+}
+
+.camera__closeButton{
+    cursor: pointer;
+    background-color: transparent;
+    position: absolute;
+    top: 15px;
+    right: 15px;
+    border: none;
+    mix-blend-mode: difference;
+}
+.camera__closeButton_icon{
+    fill: white;
+    width: 43px;
+    height: 43px;
+}
+.camera__actionButtons{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 10px;
+    height: 97px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+}
+.camera__loader{
+    display: flex;
+    justify-content: center;
+    grid-column-start: 2;
+}
+
+.camera__preview{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+}
+.camera__preview_image{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@media (max-width: 800px) {
+    .camera {
+        width: calc(100vw - 20px);
+    }
+}
+@media screen and (max-width: 450px){
+    .camera{
+        width: 100vw;
+        height: 100vh;
+        top: 0;
+        left: 0;
+        transform: none;
+    }
+    .camera__actionButtons {
+        bottom: 40px;
+    }
+}

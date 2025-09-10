@@ -1,0 +1,8 @@
+.openCameraButton{
+    font-size: 14px;
+    color: var(--color-main);
+    font-weight: 400;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}

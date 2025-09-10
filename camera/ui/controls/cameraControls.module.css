@@ -1,0 +1,30 @@
+.cameraButton{
+    background-color: transparent;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    cursor: pointer;
+}
+.cameraButton_diabled{
+    opacity: 0.1;
+    cursor: not-allowed;
+}
+
+.cameraButton__icon{
+    width: 57px;
+    height: 57px;
+}
+.cameraButton__label{
+    font-size: 24px;
+    line-height: 28px;
+    color: #fff;
+}
+
+@media screen and (max-width: 450px){
+    .cameraButton__label{
+        font-size: 18px;
+    }
+}
